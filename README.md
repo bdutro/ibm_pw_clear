@@ -37,8 +37,8 @@ I don't know. It definitely won't work on older servers that don't use UEFI. It 
 
 ## Compatibility Reports
 This tool has been reported to work on:
-* x3650 M4 (credit [@kindmartin] in #1)
-* x3200 M3 (credit [@giupasqua] in #3)
+* x3650 M4 (credit [kindmartin](https://github.com/kindmartin) in [#1](https://github.com/bdutro/ibm_pw_clear/issues/1))
+* x3200 M3 (credit [giupasqua](https://github.com/giupasqua) in [#3](https://github.com/bdutro/ibm_pw_clear/issues/3))
 
 ## Disclaimer
 
